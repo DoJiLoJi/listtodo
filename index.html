@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Список задач</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h1>Мои задачи</h1>
+      <span class="counter" id="counter">0</span>
+    </div>
+
+    <div class="input-row">
+      <input type="text" id="input" placeholder="Новая задача…" maxlength="100" />
+      <button id="add-btn">+</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <p class="empty" id="empty">Задач пока нет. Добавьте первую!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
